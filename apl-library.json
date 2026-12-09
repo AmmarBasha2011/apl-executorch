@@ -1,20 +1,20 @@
 {
-  "name": "executorch",
-  "package": "executorch",
-  "version": "1.0.0",
-  "title": "مكتبة executorch — مكتبة executorch للغة APL للغة APL",
-  "description": "مكتبة executorch للغة APL. كلمات عربية للغة APL تلف حزمة executorch.",
-  "entry": "executorch_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "executorch"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "executorch"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-executorch"
+ "name": "executorch",
+ "package": "executorch",
+ "version": "1.0.0",
+ "title": "مكتبة executorch للغة APL",
+ "description": "مكتبة executorch للغة APL. كلمات عربية للغة APL تلف حزمة executorch.",
+ "entry": "executorch_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "executorch"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "executorch"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-executorch"
 }
